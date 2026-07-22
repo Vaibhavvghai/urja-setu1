@@ -1,0 +1,15 @@
+export const queryKeys = {
+  crisisStatus: () => ['crisis', 'status'] as const,
+  chokepoints: () => ['chokepoints'] as const,
+  ports: () => ['ports'] as const,
+  routes: () => ['routes'] as const,
+  vessels: () => ['vessels'] as const,
+  shipmentEta: (shipmentId: string) => ['shipments', shipmentId, 'eta'] as const,
+  reserveSnapshot: () => ['reserve', 'snapshot'] as const,
+  reserveOptimizerPlan: () => ['reserveOptimizer', 'plan'] as const,
+  contingencyStack: () => ['contingency', 'stack'] as const,
+  shadowFleet: () => ['shadowFleet'] as const,
+  molecularCompatibility: (crude: string, refinery: string) => ['molecular', crude, refinery] as const,
+  intelligenceSignals: () => ['intelligence', 'signals'] as const,
+  systemHealth: () => ['system', 'health'] as const,
+};

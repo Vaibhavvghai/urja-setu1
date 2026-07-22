@@ -1,0 +1,67 @@
+[
+  {
+    "id": "CHOKE-HORMUZ",
+    "name": "Strait of Hormuz",
+    "lat": 26.5667,
+    "lng": 56.25,
+    "status": "OPEN",
+    "severityColor": "#22c55e",
+    "dailyVolumeBpd": 21000000,
+    "impactLevel": "CRITICAL",
+    "vesselsAffected": 142,
+    "description": "Primary maritime gateway for Persian Gulf oil exports. Handles ~21M bpd (~21% of global petroleum consumption).",
+    "alternateBypass": "Saudi East-West Petroline to Yanbu & UAE ADCOP Pipeline to Fujairah"
+  },
+  {
+    "id": "CHOKE-BABELMANDEB",
+    "name": "Bab el Mandeb",
+    "lat": 12.5833,
+    "lng": 43.3333,
+    "status": "CONGESTED",
+    "severityColor": "#f97316",
+    "dailyVolumeBpd": 6200000,
+    "impactLevel": "HIGH",
+    "vesselsAffected": 48,
+    "description": "Connects Red Sea to Gulf of Aden and Arabian Sea. Security threats cause significant diversion via Cape.",
+    "alternateBypass": "Cape of Good Hope Long-Haul Navigation"
+  },
+  {
+    "id": "CHOKE-SUEZ",
+    "name": "Suez Canal",
+    "lat": 29.9333,
+    "lng": 32.55,
+    "status": "OPEN",
+    "severityColor": "#22c55e",
+    "dailyVolumeBpd": 5000000,
+    "impactLevel": "MEDIUM",
+    "vesselsAffected": 35,
+    "description": "Crucial maritime highway connecting Red Sea and Mediterranean Sea.",
+    "alternateBypass": "Cape of Good Hope Route (+14 to +18 transit days)"
+  },
+  {
+    "id": "CHOKE-CAPE",
+    "name": "Cape of Good Hope",
+    "lat": -34.3568,
+    "lng": 18.4740,
+    "status": "OPEN",
+    "severityColor": "#22c55e",
+    "dailyVolumeBpd": 8500000,
+    "impactLevel": "LOW",
+    "vesselsAffected": 89,
+    "description": "Primary deepwater long-haul contingency bypass corridor around Southern Africa.",
+    "alternateBypass": "Primary alternate route when Suez or Red Sea chokepoints are closed"
+  },
+  {
+    "id": "CHOKE-MALACCA",
+    "name": "Strait of Malacca",
+    "lat": 2.5,
+    "lng": 101.5,
+    "status": "OPEN",
+    "severityColor": "#22c55e",
+    "dailyVolumeBpd": 16000000,
+    "impactLevel": "HIGH",
+    "vesselsAffected": 110,
+    "description": "Main shipping channel between Indian Ocean and Pacific Ocean.",
+    "alternateBypass": "Lombok or Sunda Straits (Indonesia)"
+  }
+]
